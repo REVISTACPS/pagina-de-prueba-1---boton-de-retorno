@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Actividad 2 | NeuroElite</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#0f172a;
+  color:white;
+  text-align:center;
+}
+
+.container{
+  max-width:700px;
+  margin:60px auto;
+  padding:30px;
+}
+
+.card{
+  background:#1e293b;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 0 30px rgba(0,0,0,0.6);
+}
+
+h2{
+  margin-bottom:20px;
+}
+
+p{
+  line-height:1.6;
+  margin-bottom:25px;
+}
+
+button{
+  padding:14px 25px;
+  border:none;
+  border-radius:12px;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
+  background:linear-gradient(90deg,#22c55e,#3b82f6);
+  color:white;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="card">
+
+    <h2>🔥 Actividad 2 – Nivel Intermedio</h2>
+
+    <p>
+      Bienvenido al segundo nivel de evolución.
+      Aquí el alumno debe completar su entrenamiento,
+      reflexión o actividad asignada.
+    </p>
+
+    <p>
+      Cuando termines correctamente,
+      usa el botón oficial para regresar al sistema
+      y desbloquear el siguiente nivel.
+    </p>
+
+    <button onclick="volver()">Volver al Sistema 🔙</button>
+
+  </div>
+</div>
+
+<script>
+
+function volver(){
+
+  // Verifica que el nivel actual sea 2
+  let nivelActual = parseInt(localStorage.getItem("nivelActual")) || 1;
+
+  if(nivelActual === 2){
+
+    // Marca retorno oficial del nivel 2
+    localStorage.setItem("retornoOficial","2");
+
+  }
+
+  // Cambia esta ruta por la URL real de tu dashboard
+  window.location.href="dashboard.html";
+}
+
+</script>
+
+</body>
+</html>
